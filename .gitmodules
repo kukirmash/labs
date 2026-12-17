@@ -4,3 +4,6 @@
 [submodule "os_model"]
 	path = 7sem/OS/os_model_v2
 	url = https://github.com/kukirmash/os_model.git
+[submodule "7sem/TRPO/kr"]
+	path = 7sem/TRPO/kr
+	url = https://github.com/kukirmash/BamBam.git
